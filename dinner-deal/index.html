@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinner Deal · Family Meal Deck &amp; Week Planner</title>
+  <meta name="description" content="Deal 3 face-down recipe cards from 84 everyday family meals, flip to compare tonight's picks, or deal a full 7-day lunch and dinner plan." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="hero__eyebrow">🃏 Family Meal Deck · 84 Everyday Meals</div>
+      <h1 class="hero__title">Dinner Deal</h1>
+      <p class="hero__sub">
+        Draw three mystery recipe cards, flip them over to compare tonight's options, lock your favourite, or deal a full week plan in one tap.
+      </p>
+    </header>
+
+    <nav class="tabs" aria-label="Views">
+      <button type="button" class="tab is-active" data-tab="deal">🃏 Tonight's Deal</button>
+      <button type="button" class="tab" data-tab="week">📅 Week Plan (14 Slots)</button>
+    </nav>
+
+    <!-- Filter Bar -->
+    <section class="filters" aria-label="Deck filters">
+      <div class="filter-row">
+        <button type="button" class="fchip" data-flag="quick">⚡ Quick (&le;20m)</button>
+        <button type="button" class="fchip" data-flag="lunchbox">🍱 Lunchbox</button>
+        <button type="button" class="fchip" data-flag="veg">🌱 Vegetarian</button>
+        <button type="button" class="fchip" data-flag="kidFriendly">⭐ Kid-Friendly</button>
+        <span class="deck-count" id="deckCount">84 cards in deck</span>
+      </div>
+      <div class="cuisine-row" id="cuisineRow"></div>
+    </section>
+
+    <!-- TAB 1: TONIGHT'S 3-CARD DEAL -->
+    <section id="viewDeal" class="view">
+      <div class="deal-bar">
+        <button type="button" class="btn-deal" id="dealBtn">🃏 Deal 3 New Cards</button>
+        <button type="button" class="btn-ghost" id="flipAllBtn">✨ Flip All 3</button>
+        <button type="button" class="btn-ghost" id="redealUnlockedBtn">🔄 Redeal Unlocked</button>
+      </div>
+
+      <div class="cards-table" id="cardsTable" aria-live="polite"></div>
+
+      <div class="chosen-banner hidden" id="chosenBanner">
+        <div class="chosen-banner__icon" id="chosenEmoji">🍽️</div>
+        <div class="chosen-banner__body">
+          <span class="chosen-banner__label">Tonight's Winner</span>
+          <h2 id="chosenTitle">Spaghetti Bolognese</h2>
+          <p id="chosenIngredients"></p>
+        </div>
+        <button type="button" class="btn-copy" id="copyTonightBtn">Copy</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: WEEK PLAN -->
+    <section id="viewWeek" class="view hidden">
+      <div class="deal-bar">
+        <button type="button" class="btn-deal" id="dealWeekBtn">📅 Deal Whole Week</button>
+        <button type="button" class="btn-ghost" id="copyWeekBtn">📋 Copy Week Plan</button>
+        <button type="button" class="btn-ghost" id="clearLocksBtn">🔓 Unlock All</button>
+      </div>
+
+      <div class="week-grid" id="weekGrid"></div>
+
+      <section class="pantry-box" id="pantryBox">
+        <h3>🛒 Key Ingredients This Week</h3>
+        <div class="pantry-tags" id="pantryTags"></div>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <p>Dinner Deal · The Family Toolkit · Saved locally on your device</p>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

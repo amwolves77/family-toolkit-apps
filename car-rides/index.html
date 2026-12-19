@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Rides · Family Road-Trip Radio</title>
+  <meta name="description" content="A passenger-held retro road-trip radio with 8 verbal game stations, 192 screen-free prompts, a round timer, and team scores." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="horizon" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="horizon__glow"></div>
+    <div class="mountains"></div>
+    <div class="highway">
+      <div class="highway__stripes"></div>
+    </div>
+  </header>
+
+  <main class="dash">
+    <div class="top-bar">
+      <div>
+        <span class="badge">🚗 Passenger-Held · Eyes on the Road</span>
+        <h1 class="title">Car Rides FM</h1>
+      </div>
+      <div class="top-controls">
+        <button type="button" class="chip-btn" id="soundBtn" aria-pressed="true">🔊 Static On</button>
+        <button type="button" class="chip-btn" id="shuffleAllBtn">🎲 Random Station</button>
+      </div>
+    </div>
+
+    <!-- Retro Dashboard Radio Head Unit -->
+    <section class="radio-unit" aria-label="Road-Trip Radio">
+      <div class="lcd-screen">
+        <div class="lcd-row">
+          <span class="lcd-pill" id="lcdBadge">FM STEREO</span>
+          <span class="lcd-count" id="lcdCount">192 Prompts Ready</span>
+        </div>
+        <div class="lcd-main">
+          <div class="lcd-freq" id="lcdFreq">88.5 <small>MHz</small></div>
+          <div class="lcd-station">
+            <div class="lcd-name" id="lcdName">Story FM</div>
+            <div class="lcd-tag" id="lcdTag">Group story chains &amp; plot twists</div>
+          </div>
+        </div>
+        <div class="dial-track" aria-hidden="true">
+          <div class="dial-ticks">
+            <span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>
+          </div>
+          <div class="dial-needle" id="dialNeedle"></div>
+        </div>
+      </div>
+
+      <!-- Prompt Display Card -->
+      <article class="prompt-card" id="promptCard" aria-live="polite">
+        <div class="prompt-card__meta">
+          <span class="prompt-type" id="promptType">STORY</span>
+          <span class="prompt-station" id="promptStation">📖 Story FM</span>
+        </div>
+        <p class="prompt-text" id="promptText">Tap Tune In or pick any station preset below to start the road-trip radio.</p>
+        <div class="prompt-actions">
+          <button type="button" class="btn-primary" id="tuneBtn">📡 Tune Random</button>
+          <button type="button" class="btn-secondary" id="nextOnStationBtn">⏭ Next on Station</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 8 Clickable Station Preset Cards -->
+    <section class="presets-section" aria-label="Radio Stations">
+      <div class="section-head">
+        <h2>Station Presets</h2>
+        <span>Tap any station to tune in</span>
+      </div>
+      <div class="presets-grid" id="presetsGrid"></div>
+    </section>
+
+    <!-- Handy Road-Trip Extras: Round Timer & Scoreboard -->
+    <section class="extras-grid" aria-label="Timer and Scoreboard">
+      <div class="extra-card">
+        <div class="extra-head">
+          <h3>⏱️ Round Timer</h3>
+          <span class="timer-readout" id="timerReadout">00:30</span>
+        </div>
+        <div class="timer-btns">
+          <button type="button" class="mini-btn" data-sec="30">30s</button>
+          <button type="button" class="mini-btn" data-sec="60">60s</button>
+          <button type="button" class="mini-btn mini-btn--accent" id="timerStartBtn">Start</button>
+          <button type="button" class="mini-btn" id="timerResetBtn">Reset</button>
+        </div>
+      </div>
+
+      <div class="extra-card">
+        <div class="extra-head">
+          <h3>🏆 Trip Scoreboard</h3>
+          <button type="button" class="text-reset" id="scoreResetBtn">Clear</button>
+        </div>
+        <div class="scores">
+          <div class="score-team">
+            <span class="team-name">Front Seat</span>
+            <div class="score-ctrl">
+              <button type="button" class="step-btn" data-team="a" data-delta="-1">−</button>
+              <strong id="scoreA">0</strong>
+              <button type="button" class="step-btn step-btn--plus" data-team="a" data-delta="1">+</button>
+            </div>
+          </div>
+          <div class="score-team">
+            <span class="team-name">Back Seat</span>
+            <div class="score-ctrl">
+              <button type="button" class="step-btn" data-team="b" data-delta="-1">−</button>
+              <strong id="scoreB">0</strong>
+              <button type="button" class="step-btn step-btn--plus" data-team="b" data-delta="1">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Car Rides FM · The Family Toolkit · Keep the driver's eyes on the road</p>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

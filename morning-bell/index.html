@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Bell · Daily School Send-Off</title>
+  <meta name="description" content="Pull the Morning Bell slot reels to reveal one thoughtful morning send-off and matching after-school check-in each day." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="hero">
+      <div class="hero__badge">
+        <span class="bell-dot" aria-hidden="true">🔔</span>
+        <span>Daily Family Ritual · 50 Thoughtful Pairs</span>
+      </div>
+      <h1 class="hero__title">Morning Bell</h1>
+      <p class="hero__sub">
+        Pull the reels before school drop-off for one warm morning send-off and a matching after-school check-in.
+      </p>
+    </header>
+
+    <section class="toolbar" aria-label="Controls">
+      <div class="toolbar__left">
+        <span class="pill pill--date" id="todayDate">Today</span>
+        <span class="pill pill--count" id="progressPill">0 of 50 used</span>
+      </div>
+      <div class="toolbar__right">
+        <label class="toggle">
+          <input type="checkbox" id="previewToggle" />
+          <span>Preview mode</span>
+        </label>
+        <button type="button" class="icon-btn" id="soundBtn" aria-pressed="true" title="Toggle sound">
+          🔊 Sound on
+        </button>
+        <button type="button" class="icon-btn icon-btn--ghost" id="resetBtn" title="Reset history">
+          ↺ Reset
+        </button>
+      </div>
+    </section>
+
+    <section class="machine-wrap" aria-label="Morning Bell 3-Reel Slot Machine">
+      <div class="cabinet">
+        <div class="cabinet__top">
+          <div class="marquee">
+            <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+            <span class="marquee__text" id="marqueeText">PULL FOR TODAY'S SEND-OFF</span>
+            <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+          </div>
+        </div>
+
+        <div class="cabinet__stage">
+          <div class="reels-bezel">
+            <div class="payline" aria-hidden="true"></div>
+            <div class="reels-grid" id="reelsGrid">
+              <div class="reel" id="reel0" aria-label="Reel 1">
+                <div class="reel__strip"></div>
+              </div>
+              <div class="reel" id="reel1" aria-label="Reel 2">
+                <div class="reel__strip"></div>
+              </div>
+              <div class="reel" id="reel2" aria-label="Reel 3">
+                <div class="reel__strip"></div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="lever" id="leverBtn" aria-label="Pull lever">
+            <span class="lever__mount"></span>
+            <span class="lever__arm"></span>
+            <span class="lever__knob"></span>
+          </button>
+        </div>
+
+        <div class="cabinet__footer">
+          <button type="button" class="pull-btn" id="pullBtn">
+            <span class="pull-btn__icon" aria-hidden="true">🔔</span>
+            <span class="pull-btn__label" id="pullBtnLabel">Pull the Morning Bell</span>
+          </button>
+          <p class="lock-note" id="lockNote">One locked pick per day keeps the same idea alive from breakfast to dinner.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-panel" id="resultPanel" aria-live="polite">
+      <div class="result-empty" id="resultEmpty">
+        <p class="result-empty__emoji" aria-hidden="true">🎒</p>
+        <h2>Ready for today's theme?</h2>
+        <p>Pull the handle or tap the button above to lock in today's morning send-off and after-school question.</p>
+      </div>
+
+      <div class="result-cards hidden" id="resultCards">
+        <div class="theme-banner">
+          <span class="theme-banner__icon" id="themeIcon">✨</span>
+          <div>
+            <span class="theme-banner__label" id="themeStatus">Today's Theme</span>
+            <h2 class="theme-banner__title" id="themeTitle">Curiosity</h2>
+          </div>
+        </div>
+
+        <div class="pair-grid">
+          <article class="note-card note-card--morning">
+            <div class="note-card__head">
+              <span class="note-card__tag">☀️ Morning Send-Off</span>
+              <button type="button" class="copy-btn" data-copy="morning">Copy</button>
+            </div>
+            <p class="note-card__text" id="morningText"></p>
+            <p class="note-card__hint">Say it at the front door, in the car, or at the school gate.</p>
+          </article>
+
+          <article class="note-card note-card--after">
+            <div class="note-card__head">
+              <span class="note-card__tag">🌇 After-School Check-In</span>
+              <button type="button" class="copy-btn" data-copy="after">Copy</button>
+            </div>
+            <p class="note-card__text" id="afterText"></p>
+            <p class="note-card__hint">Bring it back at pick-up or around the dinner table.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="history-section" id="historySection">
+      <div class="history-head">
+        <h3>Recent Picks</h3>
+        <span class="history-sub" id="historySub">Saved on this device</span>
+      </div>
+      <div class="history-list" id="historyList"></div>
+    </section>
+
+    <footer class="footer">
+      <p>Morning Bell · Part of The Family Toolkit · Works offline on your device</p>
+    </footer>
+  </main>
+
+  <script src="./phrases.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

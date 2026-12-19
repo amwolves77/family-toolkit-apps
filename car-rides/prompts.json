@@ -1,0 +1,1025 @@
+{
+  "title": "Car Rides",
+  "subtitle": "Family Road-Trip Radio",
+  "stations": [
+    {
+      "name": "Story FM",
+      "freq": "88.5",
+      "emoji": "📖",
+      "tagline": "Group story chains & plot twists",
+      "color": "#F59E0B"
+    },
+    {
+      "name": "Sound Wave",
+      "freq": "91.3",
+      "emoji": "🎵",
+      "tagline": "Humming, beats & audio games",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Word Battles",
+      "freq": "94.7",
+      "emoji": "⚡",
+      "tagline": "Rhymes, categories & quick wits",
+      "color": "#A78BFA"
+    },
+    {
+      "name": "Spotting Live",
+      "freq": "97.9",
+      "emoji": "👀",
+      "tagline": "Out-the-window road challenges",
+      "color": "#34D399"
+    },
+    {
+      "name": "Silly Hour",
+      "freq": "100.5",
+      "emoji": "😂",
+      "tagline": "Funny voices & ridiculous pitches",
+      "color": "#FB7185"
+    },
+    {
+      "name": "Rather Radio",
+      "freq": "103.1",
+      "emoji": "⚖️",
+      "tagline": "Impossible choices & debates",
+      "color": "#FBBF24"
+    },
+    {
+      "name": "Memory Loop",
+      "freq": "105.7",
+      "emoji": "🧠",
+      "tagline": "Memory chains & family recall",
+      "color": "#60A5FA"
+    },
+    {
+      "name": "Creature Theatre",
+      "freq": "107.9",
+      "emoji": "🦊",
+      "tagline": "Animal voices & wild improv",
+      "color": "#4ADE80"
+    }
+  ],
+  "prompts": [
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Group story: the youngest passenger starts with 'Suddenly the car sprouted wings...' Go around twice."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "One-sentence chain: open with 'The traffic light turned purple and...' Everyone adds one line."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Mystery detour: start with 'We took the wrong exit and found a hidden town made of...' Keep it going."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Two-word story: build an adventure around the car where each person can only say two words per turn."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Backwards tale: start at the happy ending ('And that is how we won the giant trophy') and explain how it happened."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Headline spark: pick any sign you just passed and turn it into the title of a wild spy story."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Time-travel road trip: our car accidentally drives into the year 3026. Describe the first three things outside the window."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Tiny hero: tell a story about a brave ant who stowed away in the glovebox."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Fortunately / Unfortunately: alternate starting each sentence with 'Fortunately...' and 'Unfortunately...'"
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Secret passenger: imagine an invisible wizard is sitting in the boot. What spell did they just cast on the highway?"
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Movie pitch: invent a blockbuster film about a family trying to deliver a melting ice-cream cake across town."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Fairy-tale remix: retell Goldilocks or Three Little Pigs as if it happened on a modern road trip."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Sound-effect story: one person narrates a jungle adventure while everyone else supplies the sound effects."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Three-object quest: pick three things visible inside the car. A hero must use all three to save the day."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Superhero origin: invent a road-trip superhero named Captain Detour. What is their weakness?"
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Postcard from Mars: tell the story of our first five minutes driving a rover on Mars."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Talking GPS: the navigation voice suddenly starts giving ridiculous life advice. Act out the next three turns."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Lost treasure map: we find a map under the floor mat. Where does the X lead?"
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Weather twist: suddenly it starts raining popcorn outside. How does the town react?"
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Switcheroo: kids and parents swap roles for a one-minute story about planning this trip."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Rhyme-line story: each person adds a line to a silly poem about where we are heading."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Cliffhanger challenge: tell a 30-second adventure and stop on the biggest cliffhanger you can invent."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "The talking billboard: pick the next billboard we pass and tell the backstory of the person on it."
+    },
+    {
+      "area": "Story FM",
+      "type": "story",
+      "text": "Campfire legend: invent a friendly local legend about the biggest hill or bridge on this route."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Hum the first 5 seconds of a well-known song. First passenger to name it goes next."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Rhythm echo: tap a 4-beat pattern on your knees. Everyone else repeats it, then add two more beats."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Song-word duel: pick a word (sun, road, star, love). Take turns singing one line of a song containing it."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Radio static quiz: hum a movie theme tune using only the syllable 'beep'."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "One-note challenge: sing a famous chorus without changing pitch at all while the car guesses it."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Soundtrack DJ: describe the scenery outside as if we are in an action movie, then hum the background score."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Car orchestra: assign each person one sound (drum, bass, trumpet, cymbal) and jam for 20 seconds."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Alphabet jingle: sing the alphabet to the tune of a completely different song."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Slow-motion singer: sing a fast pop chorus at half speed until someone recognizes it."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Sound-effect charades: make a household sound (toaster, zipper, rain on a roof) and let the car guess."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Finish the lyric: sing two lines of a favourite song and pause on the last word for the car to shout it."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Whisper choir: everyone hums 'Happy Birthday' as quietly as possible while staying in sync."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Animal choir: hum 'Twinkle Twinkle' in your best duck, frog, or opera-singer voice."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Clap-and-snap relay: pass a single clap around the car faster and faster without dropping the beat."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Theme-song creator: invent a 10-second theme song for today's trip."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Guess the decade: someone names a classic song and everyone guesses whether it is older than the parents."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Commercial break: record a fake 15-second radio ad for the snack bag in the car."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Echo canyon: one person shouts a funny phrase (at car volume) and everyone echoes it softer and softer."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Beatbox battle: two passengers trade 5-second silly beatbox loops while the car votes on the grooviest."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Instrument guess: imitate an instrument (violin, bagpipes, banjo, tuba) for 5 seconds."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Speed sing: sing 'Row, Row, Row Your Boat' as a two-part round."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Mood remix: sing a cheerful nursery rhyme in a super spooky ghost voice."
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Horn harmony: invent a polite musical horn sound that means 'Have a great day!'"
+    },
+    {
+      "area": "Sound Wave",
+      "type": "game",
+      "text": "Road-trip top 3: everyone names their #1 pump-up song for long drives."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Category lightning: name as many fruits as you can around the car without pausing or repeating."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Last-letter chain: say a country; the next person says a country starting with its last letter."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Rhyme rumble: pick a word (car, blue, snack, cake). Go around rhyming until someone runs out."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "20 Questions (mini): think of something smaller than a backpack. The car gets 12 yes/no questions."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Forbidden letter: talk about what we are doing today for 30 seconds without using the letter E."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Three-word review: describe your favourite movie using only three words. Car guesses the title."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Alphabet soup: go A to Z naming things you might find at a supermarket."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Opposite day: answer three normal questions using only the exact opposite of what you mean."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Word association sprint: say the first word that pops into your head from the previous word. Reach 20!"
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Compound mashup: invent a brand-new word by gluing two random words together and define it."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Five-second rule: name three things that are sticky in 5 seconds."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Five-second rule: name three things you only see at night in 5 seconds."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Synonym swap: say 'The big fast dog ran home' replacing every word with a fancier word."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Acronym game: spot a 3-letter licence plate ahead and invent the funniest phrase it stands for."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Spelling bee twist: spell a 6-letter word going around the car one letter per person."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Odd one out: name four things where three share a secret link. Car guesses the odd one out."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "No yes, no no: answer five quick questions from the car without saying 'yes' or 'no'."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Tongue-twister showdown: say 'Red lorry, yellow lorry' five times fast."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Category countdown: name 10 things with wheels before the 30-second timer runs out."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Riddle relay: share a favourite riddle or invent a simple 'What am I?' clue."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Double-letter hunt: take turns naming words with double letters (pizza, balloon, coffee, puddle)."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "One-syllable chat: describe breakfast using only one-syllable words."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Name-that-job: give three clues about a job without naming it while the car guesses."
+    },
+    {
+      "area": "Word Battles",
+      "type": "game",
+      "text": "Mini debate: argue for 20 seconds why a hotdog is (or is not) a sandwich."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Rainbow race: spot one car of every colour (red, orange, yellow, green, blue, purple) in order!"
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Alphabet signs: find the letters A through G on road signs or shop fronts outside."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Yellow-car tally: first person to spot three yellow vehicles wins a point."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Cloud gallery: find the weirdest cloud shape out the window and give it a museum title."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Bridge & tunnel alert: everyone lifts their feet (safely seated!) every time we cross a bridge."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Truck-cargo guess: spot a delivery truck and invent the funniest secret cargo inside it."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Bird counter: tally every bird perched on wires, fences, or trees for the next 60 seconds."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Number hunter: find the numbers 1 through 10 in order on signs or licence plates."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Green-light cheer: predict whether the next traffic light will be green or red before we see it."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Architecture judge: rate the coolest house, tree, or building we pass in the next minute."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Left vs Right: Left side counts white cars, Right side counts blue cars for 60 seconds."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Dog-spotter bonus: first person to spot a dog on a walk gets 2 points."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Weird street name: find the funniest or most unusual street or shop name on this stretch."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Wheel check: spot a vehicle with more than 4 wheels or fewer than 4 wheels."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Horizon spy: classic I Spy with a twist, only picking things that stay visible for at least 5 seconds."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Bumper-sticker poet: invent a hilarious bumper sticker for the car right in front of us."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Nature tracker: spot three different kinds of trees, palms, or bushes along the road."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Clock watcher: everyone guesses how many minutes until we reach our destination."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Colour blitz: pick a rare colour (lime green, gold, purple) and see if we spot it before the next turn."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Sign-word remix: take two words from two different signs and mash them into a superhero name."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Roof-rack mystery: spot a car with something on its roof and guess their weekend plan."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Shadow chaser: check which side of the road the shadows fall on and figure out which way is north."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Smile wave: count how many pedestrians or cyclists we pass in the next two minutes."
+    },
+    {
+      "area": "Spotting Live",
+      "type": "game",
+      "text": "Landmark memory: remember the last big landmark we passed and describe one detail about it."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "News anchor mode: report on what is happening in the back seat like breaking international news."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Worst invention ever: pitch a totally useless car gadget and try to sell it for $99."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Accent swap: give the driver directions to the next snack stop in a posh royal voice."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Food critic: review the last snack you ate as if it were served at a Michelin-star restaurant."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Compliment battle: trade overly dramatic, ridiculous compliments back and forth for 30 seconds."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Alien tourist: pretend you are an alien visiting Earth and ask three confused questions about traffic lights."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Fake history: make up a completely untrue reason why steering wheels are round."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Superhero sidekick: invent a goofy sidekick name for yourself using your shirt colour and last snack."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Sports commentator: narrate the car waiting at a red light as if it were the final lap of a Grand Prix."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Silly law: if you were Mayor of Road Trips for one day, what hilarious traffic rule would you pass?"
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Movie trailer voice: introduce our destination starting with 'In a world where nobody packed enough snacks...'"
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Robot mode: talk in a stiff robot voice for 30 seconds while explaining how to make toast."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Dad-joke duel: everyone shares the cheesiest joke or pun they know. Groans count as points."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Pirate GPS: translate 'Turn left at the roundabout in 200 metres' into pirate speak."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Backwards compliments: try to give someone a nice compliment while sounding mildly grumpy."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Cartoon physics: if our car could do one cartoon trick right now, what would it be?"
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Silly talent show: invent a weird talent (like whistling backwards) and describe your world championship."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Weather drama: give a wildly over-the-top forecast for the back seat climate."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Food fight debate: defend why cereal is technically a soup (or prove it is not)."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Secret agent codenames: give everyone in the car a ridiculous spy codename."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Excuse generator: invent the funniest fake excuse for being five minutes late to a picnic."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Tiny concert: pretend the dashboard knobs are a DJ booth and announce the next track."
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Mystery button: imagine a shiny red button appeared on the dashboard. What silly thing does it do?"
+    },
+    {
+      "area": "Silly Hour",
+      "type": "funny",
+      "text": "Reverse interview: kids interview the parents with three totally goofy questions."
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have a car that can fly or a car that can dive underwater like a submarine?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather only eat crunchy foods or only eat soft foods for a whole week?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather be able to talk to animals or speak every human language instantly?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather live in a treehouse in the forest or a houseboat on a calm bay?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have springs on your shoes or tiny roller skates built into your heels?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather travel 100 years into the past or 100 years into the future?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have a pet dragon the size of a puppy or a friendly elephant the size of a pony?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather sneeze confetti or burp soap bubbles?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather always have to sing instead of speak, or dance everywhere instead of walk?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather explore the deepest ocean trench or walk on the moon?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have unlimited free ice cream or unlimited free pizza for a year?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather be invisible for 10 minutes a day or be able to teleport once a week?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have summer weather all year or snowy winter all year?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather shrink to the size of an ant for an hour or grow as tall as a giraffe?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather be a world-famous chef, an astronaut, or a wildlife photographer?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather never have to do homework or never have to clean your room?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather ride a giant turtle to school or zip-line there every morning?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather find a hidden treasure chest or discover a brand-new species of animal?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have a rewind button for the last 10 seconds or a pause button for 5 minutes?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather sleep in a hammock every night or in a giant beanbag?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather be able to breathe underwater or glide like a flying squirrel?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather invent a famous toy or write a bestselling adventure book?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather go on a cross-country train trip or a sailing trip across islands?"
+    },
+    {
+      "area": "Rather Radio",
+      "type": "game",
+      "text": "Would you rather have a robot that folds laundry or a robot that cooks amazing pancakes?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Picnic basket chain: 'I went on a road trip and packed...' Each person repeats the list and adds one item."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Alphabet suitcase: pack items from A to J in order, repeating the whole chain every turn."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "High-low rewind: everyone shares one highlight from this week and one funny surprise."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Best trip ever: name a favourite family outing from memory and one tiny detail you still picture."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Five-second recall: close your eyes and name three things currently sitting in the front console."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Dinner detective: can everyone remember what we ate for dinner two nights ago?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "First-time story: parents share a funny memory from when they were the kids' age."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Song memory: what was the very last song we heard before turning on this game?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Movie quiz: pick a movie we all watched together and ask two trivia questions about it."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Number sequence: one person says 3 random digits; the next repeats them and adds 1 more digit."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Three-thing recap: name three cool things you saw or did yesterday."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Birthday flashback: recall one favourite cake or surprise from a past birthday."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Animal chain: build a memory chain of animals where each new animal is bigger than the last."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Holiday memory: what is the funniest thing that ever went slightly wrong on a trip?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "School/work spotlight: recall one interesting thing you learned earlier this week."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Colour recall: without looking down, what colour shoes is everyone in the car wearing?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Recipe memory: try to list every single ingredient in your favourite homemade meal."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Bookworm check: name the main character of the last three books you read."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Geography quiz: name five towns, beaches, or parks we have visited together."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Sound memory: recall a sound from nature you heard recently."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Joke vault: try to retell a joke someone in the family told weeks ago."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Friend trivia: name three things your best friend loves."
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Back-in-time: what was your favourite toy or game three years ago?"
+    },
+    {
+      "area": "Memory Loop",
+      "type": "game",
+      "text": "Future memory: predict one moment from today that we will still laugh about next month."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Animal GPS: give directions to the next turn in the voice of a very excited puppy."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Wildlife documentary: narrate a passenger opening a snack wrapper like David Attenborough."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Cat court: pretend a dramatic cat is judging our driving smoothness out of 10."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Zoo escape: pick two animals. Act out a 20-second conversation between them planning a road trip."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Dinosaur traffic: how would a T-Rex handle a drive-through window? Act it out!"
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Seagull heist: give a dramatic play-by-play of a seagull trying to steal a hot chip."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Animal impressions: make three quick animal sounds in a row while the car guesses all three."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Pet review: if a dog wrote a five-star review of hanging its head near a car window, what would it say?"
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Kangaroo taxi: invent a safety briefing for passengers riding inside a giant kangaroo pouch."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Sleepy sloth: answer the question 'Are we there yet?' as slowly as a sloth."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Busy bee: buzz through a super-fast 10-second summary of your morning."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Frog weather report: deliver today's weather forecast with a ribbit after every third word."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Owl professor: give wise, hooting advice about why snacks must be shared fairly."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Octopus driver: explain why an octopus would be the best (or worst) road-trip navigator."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Penguin parade: describe what a bus full of penguins would argue about on holiday."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Squirrel panic: act out a squirrel trying to remember where it hid 47 acorns."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Dolphin translator: make a cheerful dolphin chatter and have the next passenger translate it."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Grumpy badger: complain politely about the music volume in a grumpy badger voice."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Parrot echo: repeat the next person's sentence in a squawky pirate-parrot voice."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Lion announcer: roar out a grand introduction for the next town or street we enter."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Hybrid creature: invent a 'Giraffepotamus' or 'Sharkaroo' and describe how it travels."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Ant march: invent a tiny marching chant for ants carrying a giant potato chip."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Duck debate: argue whether bread or peas is the superior pond snack in a duck voice."
+    },
+    {
+      "area": "Creature Theatre",
+      "type": "funny",
+      "text": "Chameleon challenge: blend into the car's vibe by matching the last person's voice and energy."
+    }
+  ],
+  "version": "2.0-public"
+}

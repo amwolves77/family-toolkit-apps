@@ -1,0 +1,424 @@
+:root {
+  --linen: #FAF5EC;
+  --card: #FFFDF8;
+  --espresso: #2D1E17;
+  --muted: #6E5C52;
+  --terra: #C84B31;
+  --terra-dark: #9E3620;
+  --basil: #2E6F40;
+  --saffron: #EAB308;
+  --border: rgba(45, 30, 23, 0.13);
+  --shadow: 0 14px 32px rgba(45, 30, 23, 0.12);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; overflow-x: hidden; }
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--espresso);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(234, 179, 8, 0.15), transparent 38%),
+    radial-gradient(circle at 90% 18%, rgba(200, 75, 49, 0.12), transparent 36%),
+    var(--linen);
+  min-height: 100vh;
+}
+
+.shell {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 24px 18px 44px;
+}
+
+.hero { text-align: center; margin-bottom: 18px; }
+.hero__eyebrow {
+  display: inline-block;
+  background: var(--espresso);
+  color: #FFF8EC;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+.hero__title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  margin: 10px 0 6px;
+  color: var(--espresso);
+}
+.hero__sub {
+  margin: 0 auto;
+  max-width: 600px;
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.5;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.tab {
+  border: 1.5px solid var(--border);
+  background: var(--card);
+  color: var(--espresso);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 800;
+  padding: 10px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.tab.is-active {
+  background: var(--espresso);
+  color: #FFFDF8;
+  border-color: var(--espresso);
+  box-shadow: 0 8px 18px rgba(45, 30, 23, 0.22);
+}
+
+/* Filters */
+.filters {
+  background: rgba(255, 253, 248, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+}
+.filter-row, .cuisine-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.cuisine-row { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+
+.fchip, .cchip {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--espresso);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.fchip.is-on { background: var(--basil); color: #FFF; border-color: var(--basil); }
+.cchip.is-on { background: var(--terra); color: #FFF; border-color: var(--terra); }
+.deck-count {
+  margin-left: auto;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.hidden { display: none !important; }
+
+/* Action Bar */
+.deal-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.btn-deal {
+  border: none;
+  background: linear-gradient(180deg, #DC5B3F 0%, var(--terra) 60%, var(--terra-dark) 100%);
+  color: #FFFDF8;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 13px 24px;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(200, 75, 49, 0.3);
+  transition: transform 0.12s ease;
+}
+.btn-deal:hover { transform: translateY(-2px); }
+.btn-ghost {
+  border: 1.5px solid var(--border);
+  background: var(--card);
+  color: var(--espresso);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 11px 16px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.btn-ghost:hover { background: #FFF5E4; }
+
+/* 3D Flipping Recipe Cards Table */
+.cards-table {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.card-slot {
+  perspective: 1100px;
+  min-height: 330px;
+}
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+.card-slot.is-flipped .card-inner {
+  transform: rotateY(180deg);
+}
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+/* Card Back (Mystery Recipe Card) */
+.card-back {
+  background:
+    repeating-linear-gradient(45deg, rgba(255, 248, 236, 0.06) 0 10px, transparent 10px 20px),
+    linear-gradient(155deg, #3D261C 0%, #241610 100%);
+  border: 4px solid #EAB308;
+  color: #FFF8EC;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+}
+.card-back__crest {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: rgba(234, 179, 8, 0.16);
+  border: 2px solid #EAB308;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.card-back__num {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #FDE047;
+}
+.card-back h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 1.35rem;
+  margin: 6px 0;
+}
+.card-back p { font-size: 0.82rem; color: rgba(255, 248, 236, 0.75); margin: 0; }
+
+/* Card Front (Revealed Meal) */
+.card-front {
+  transform: rotateY(180deg);
+  background: var(--card);
+  border: 2px solid var(--border);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  cursor: default;
+}
+.card-slot.is-locked .card-front {
+  border-color: var(--basil);
+  box-shadow: 0 0 0 2px rgba(46, 111, 64, 0.25), var(--shadow);
+}
+.card-front__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.cuisine-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: #FFF1D6;
+  color: var(--espresso);
+  padding: 4px 9px;
+  border-radius: 8px;
+}
+.time-badge { font-size: 0.76rem; font-weight: 700; color: var(--muted); }
+.card-emoji { font-size: 2.6rem; line-height: 1; margin: 4px 0 8px; }
+.card-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.24rem;
+  line-height: 1.22;
+  margin: 0 0 6px;
+}
+.card-blurb {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.45;
+  margin: 0 0 10px;
+}
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+.mini-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #F3ECE0;
+  color: var(--espresso);
+}
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+}
+.pick-btn {
+  flex: 1;
+  border: none;
+  background: var(--basil);
+  color: #FFF;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 9px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.lock-btn {
+  border: 1px solid var(--border);
+  background: #FAF3E6;
+  color: var(--espresso);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 9px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.card-slot.is-locked .lock-btn { background: #E3F3E8; color: var(--basil); border-color: var(--basil); }
+
+/* Tonight's Winner Banner */
+.chosen-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--espresso);
+  color: #FFFDF8;
+  border-radius: 20px;
+  padding: 16px 20px;
+  box-shadow: var(--shadow);
+}
+.chosen-banner__icon { font-size: 2.3rem; flex-shrink: 0; }
+.chosen-banner__body { flex: 1; }
+.chosen-banner__label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FDE047;
+}
+.chosen-banner h2 { font-family: 'Fraunces', serif; margin: 2px 0 4px; font-size: 1.35rem; }
+.chosen-banner p { margin: 0; font-size: 0.82rem; color: rgba(255, 253, 248, 0.8); }
+.btn-copy {
+  border: 1px solid rgba(255, 253, 248, 0.3);
+  background: rgba(255, 253, 248, 0.12);
+  color: #FFF;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Week Plan */
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.day-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 8px 20px rgba(45, 30, 23, 0.06);
+}
+.day-card__title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.08rem;
+  margin: 0 0 10px;
+  color: var(--terra-dark);
+}
+.slot-row {
+  background: #FAF5EC;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 9px 10px;
+  margin-bottom: 8px;
+}
+.slot-row:last-child { margin-bottom: 0; }
+.slot-row.is-locked { border-color: var(--basil); background: #EDF7F0; }
+.slot-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.slot-label { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.slot-btns { display: flex; gap: 5px; }
+.slot-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  font-size: 0.74rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.slot-meal { font-size: 0.88rem; font-weight: 700; color: var(--espresso); }
+.slot-meta { font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+
+.pantry-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+}
+.pantry-box h3 { margin: 0 0 10px; font-size: 0.96rem; }
+.pantry-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.pantry-pill {
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: #F6EFE2;
+  color: var(--espresso);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.footer { text-align: center; margin-top: 24px; font-size: 0.78rem; color: var(--muted); }
+
+@media (max-width: 780px) {
+  .cards-table { grid-template-columns: 1fr; }
+  .card-slot, .card-inner { min-height: 295px; }
+  .deck-count { margin-left: 0; width: 100%; }
+  .chosen-banner { flex-direction: column; text-align: center; }
+}
+
+.card-slot.is-flipped .card-back { pointer-events: none; }
+.card-slot:not(.is-flipped) .card-front { pointer-events: none; }

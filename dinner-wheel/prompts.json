@@ -1,0 +1,1229 @@
+{
+  "title": "Dinner Wheel",
+  "areas": [
+    "Chill",
+    "Creative",
+    "Pets & Animals",
+    "Education",
+    "Family project",
+    "House project",
+    "Leisure",
+    "Out & about",
+    "Personal project",
+    "Sport"
+  ],
+  "growth": [
+    "Business",
+    "Creative",
+    "Emotional",
+    "Learning",
+    "Nature",
+    "Physical",
+    "Practical",
+    "Social",
+    "Teamwork"
+  ],
+  "prompts": [
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "What made you smile today, even a tiny thing?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "If tonight were a movie, what would the title be?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "What was the calmest moment of your whole week?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "If you could replay one hour from the last seven days, which one?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "What is a sound that instantly helps you relax?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "Who did something kind for you recently?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "What are you quietly looking forward to this weekend?"
+    },
+    {
+      "area": "Chill",
+      "type": "talk",
+      "text": "If you could teleport to any cosy spot for 10 minutes after dinner, where would you go?"
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "Invent a ridiculous new holiday only our family celebrates: give it a name and one silly rule."
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "Rate today's weather as if you were a dramatic food critic."
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "If your pillow could talk, what would it complain about?"
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "Give tonight's dinner a five-star fancy restaurant name."
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "What is the weirdest dream you can remember having?"
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "If everyone at this table swapped jobs for one day, who would fail first?"
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "Invent a completely useless superpower you would still secretly love to have."
+    },
+    {
+      "area": "Chill",
+      "type": "funny",
+      "text": "Describe your morning routine in three overly dramatic movie-trailer words."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Close your eyes for 15 seconds, then take turns naming one sound you heard."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Take three slow deep breaths together and see who can exhale the quietest."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Give a genuine, specific compliment to the person sitting on your left."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Name three things in this room you are grateful for in 10 seconds."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Keep a totally straight face for 20 seconds while everyone else tries to make you smile."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Balance a spoon on the back of your hand for 10 seconds."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Share one good thing about today using only five words."
+    },
+    {
+      "area": "Chill",
+      "type": "challenge",
+      "text": "Whisper a secret kindness goal for tomorrow to the person next to you."
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "If you could design a brand-new board game, what would players try to win?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "What colour best matches your mood today, and why?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "If you could paint a giant mural on one wall of our home, what would be on it?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "What is a song, book, or movie you wish you had invented?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "If you had a magic workshop for an afternoon, what would you build first?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "What two ordinary objects would make an awesome invention if you combined them?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "If our family started a band, what would our band name and style be?"
+    },
+    {
+      "area": "Creative",
+      "type": "talk",
+      "text": "What character from a story would you invite to sit at this table tonight?"
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Pitch a ridiculous new ice-cream flavour and convince the table to try a scoop."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Invent a brand-new word and make up a convincing dictionary definition for it."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Describe tonight's meal as if you were an alien seeing human food for the first time."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "If vegetables could form a rock band, who plays drums and who sings lead?"
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Create a 10-second TV jingle for a pair of mismatched socks."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Rename everyone at the table using a fruit and a weather word."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Make up a completely fake origin story for the fork."
+    },
+    {
+      "area": "Creative",
+      "type": "funny",
+      "text": "Design the world's worst theme park ride in two sentences."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Air-draw a 10-second doodle of an animal while the person on your left guesses what it is."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Start a one-sentence story; go around the table adding one sentence each until it wraps up."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Hum the first 5 seconds of a famous song and see who guesses it fastest."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Spell a five-letter food word backwards without looking at anything."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Invent a two-line rhyme about something currently on the dinner table."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Mime opening a stubborn jar, a giant gift, or a tiny treasure chest: table guesses which."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Name five things that are green, round, or noisy in 10 seconds."
+    },
+    {
+      "area": "Creative",
+      "type": "challenge",
+      "text": "Give the table a movie plot in three emojis spoken out loud."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "If you could spend one day seeing the world through any animal's eyes, which animal?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "What wild animal do you think would make the funniest houseguest?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "If pets could text their owners during the day, what would they say?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "What is the smartest or funniest thing you have ever seen an animal do?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "If you could adopt any mythical creature as a family pet, which one and where would it sleep?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "Which animal matches your personality best on a Monday morning?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "What animal superpower (echolocation, camouflage, night vision) would be most useful at school or work?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "talk",
+      "text": "If animals ran the city for a week, which species would be the best mayor?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "If a family dog or cat had a secret daytime job, what would its job title and uniform be?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "What would a squirrel's Yelp review of our neighbourhood look like?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "Invent a brand-new hybrid animal by mixing two real ones: name it and describe its habitat."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "If pigeons held a daily meeting on the roof, what would be item number one on the agenda?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "What does a goldfish think when it sees humans waving through the glass?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "Write a dramatic soap-opera line spoken by a very grumpy cat."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "If octopuses played sports, which sport would they instantly dominate?"
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "funny",
+      "text": "Explain why penguins wear tuxedos as if it were a serious historical fact."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Do your best five-second impression of a surprised penguin, sleepy sloth, or excited puppy."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Name seven animals that start with the letter S before the table counts to 15."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Act out an animal eating dinner without making a sound while the table guesses."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Go around the table naming animals from A to G without repeating."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Make the quietest possible roar of a lion and the loudest possible squeak of a mouse."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Walk your fingers across the table like a crab, a giraffe, or a frog: table guesses."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Invent a new animal sound and tell the table what creature makes it."
+    },
+    {
+      "area": "Pets & Animals",
+      "type": "challenge",
+      "text": "Name three animals that live in the ocean, three in the jungle, and three in the desert."
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "What is one genuinely interesting fact you learned recently?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "If you could ask any scientist or inventor from history one question, what would it be?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "What is a school or life subject you wish had a whole museum dedicated to it?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "What is something you used to find tricky that feels easy now?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "If you could speak any language fluently overnight, which one would you pick first?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "What question about space, nature, or the human body still puzzles you?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "Who is a teacher, coach, or mentor who explained something in a way you never forgot?"
+    },
+    {
+      "area": "Education",
+      "type": "talk",
+      "text": "If kids designed the school timetable, what brand-new class would be mandatory?"
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "Explain how gravity works to a five-year-old in 15 seconds."
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "Give a wildly wrong, hilariously confident explanation of why the sky is blue."
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "If dinosaurs had smartphones, what apps would be on their home screen?"
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "Translate one normal dinner sentence into overly fancy professor language."
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "What historical figure would be the most confused by a microwave?"
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "Invent a fake school subject and describe what the final exam looks like."
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "Explain what a cloud is using only food comparisons."
+    },
+    {
+      "area": "Education",
+      "type": "funny",
+      "text": "If math numbers had personalities, which number would be the biggest troublemaker?"
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Pick a word on the table and spell it out loud one letter at a time around the circle."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Do a 15-second mini-TED talk on any random topic the person on your right picks."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Estimate how many steps it is from this chair to the front door, then check after dinner."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Name five capital cities around the world in 15 seconds."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Count backwards from 30 by threes without pausing."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Teach the table one useful word, trick, or fact in under 20 seconds."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Name three inventions from the last 100 years you could not live without."
+    },
+    {
+      "area": "Education",
+      "type": "challenge",
+      "text": "Give a one-sentence summary of the last book or article you read."
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "What is one fun weekend project we should tackle together soon?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "If we buried a family time capsule tomorrow, what single item would you put inside?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "What family tradition do you love most, and what new one should we invent?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "If our family wrote a cookbook together, what three recipes must go on page one?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "What is a skill we could all learn together over the next month?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "If we had a free Saturday with zero chores, how should we spend it as a team?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "What is one memory from the past year that belongs in our family highlight reel?"
+    },
+    {
+      "area": "Family project",
+      "type": "talk",
+      "text": "How could we surprise a neighbour, friend, or relative with a small act of kindness?"
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "Pitch a family business in 20 seconds: wildest idea wins."
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "If our family ran a quirky hotel, what would the free welcome snack and house rule be?"
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "Assign everyone at the table a role on a pirate ship or spaceship crew."
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "Design our official family crest: pick one animal, one food, and a funny motto."
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "If someone made a cartoon about our household, what would episode one be about?"
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "Invent a secret family handshake in words before we try it out."
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "If we opened a food truck together, what would be on the menu and what would it be called?"
+    },
+    {
+      "area": "Family project",
+      "type": "funny",
+      "text": "Vote on who at this table would survive longest on a deserted island, and why."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Plan a 3-step Sunday micro-adventure together in 30 seconds: where, snack, and one activity."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Everyone names one song to add to our next road-trip playlist."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Pick a theme for next Friday's dinner (taco bar, picnic on the floor, breakfast for dinner)."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "In 20 seconds, brainstorm five free things we can do together this week."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Go around the table and name one thing you appreciate about how our team works."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Invent a 5-word family cheer and say it together on the count of three."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Choose one board game or puzzle to pull off the shelf before the weekend ends."
+    },
+    {
+      "area": "Family project",
+      "type": "challenge",
+      "text": "Everyone pitches one movie for the next family movie night in one sentence."
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "If you could add one dream feature to our home (a treehouse, reading nook, climbing wall), what would it be?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "What corner of the house feels cosiest to you?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "What is one small upgrade that would make mornings smoother for everyone?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "If you could redesign your bedroom with any theme, what would it look like?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "What plant, herb, or flower would you love to grow at home?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "What chore do you secretly not mind doing when good music is playing?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "If we had a magic robot helper for just one household job, which job gets automated first?"
+    },
+    {
+      "area": "House project",
+      "type": "talk",
+      "text": "What is one thing in this room that could be organized in a smarter way?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "Imagine our house has a hidden secret room behind a bookcase: what is inside?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "If household appliances could go on strike, which one would cause chaos fastest?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "Give the vacuum cleaner, toaster, or washing machine a superhero name and catchphrase."
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "If you could replace all the stairs or hallways with one fun transport method, what is it?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "What would our front door say if it kept a diary of everyone walking in and out?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "Invent a ridiculous new chore that sounds official but is actually fun."
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "If our kitchen were a cooking show set, what would the show be titled?"
+    },
+    {
+      "area": "House project",
+      "type": "funny",
+      "text": "Describe your dream secret fort inside this house in three wild details."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Spot one thing in this room that could be tidied or improved, kindly and constructively."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Name five useful things you can fix or build with cardboard and tape."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Everyone picks one 5-minute tidy mission to blitz together right after dinner."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Look around the room for 5 seconds, close your eyes, and name four colours you saw."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Pitch a 2-minute upgrade for the dinner table setup (music, candles, placemats, trivia)."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Name three ways our household can save water or electricity this week."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Describe the exact route from your chair to the fridge with your eyes closed."
+    },
+    {
+      "area": "House project",
+      "type": "challenge",
+      "text": "Think of one item we no longer use that could be donated to help someone else."
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "What is your all-time favourite board game, card game, or rainy-day activity?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "If you had two completely unscheduled hours right now, how would you spend them?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "What book, comic, or show has hooked you lately?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "What is the best rainy-day memory you can think of?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "If you could jump inside any video game or movie world for a day, which one?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "What hobby looks super fun that you have never tried yet?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "Do you prefer cozy indoor days or big outdoor adventures, and why?"
+    },
+    {
+      "area": "Leisure",
+      "type": "talk",
+      "text": "What is a joke, riddle, or funny video that always makes you laugh?"
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "Tell the best cheesy dad-joke or pun you know right now."
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "If Monopoly had a brand-new family edition, what would the funniest Chance card say?"
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "Invent a board game where losing is actually better than winning."
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "Give a dramatic one-star review of bedtime."
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "If toys came alive like in Toy Story, which item in our house would be the boss?"
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "What movie would be 10 times funnier if the main hero were a duck?"
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "Make up a completely ridiculous rule for rock-paper-scissors."
+    },
+    {
+      "area": "Leisure",
+      "type": "funny",
+      "text": "Describe your favourite hobby as if it were an extreme Olympic daredevil stunt."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Play one lightning round of rock-paper-scissors with the person across from you: best of three."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Play 20 Questions (mini version: 8 questions) for an object in the room."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Tell a joke or riddle and see if you can stump the table."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Name three movies, books, or games that feature a journey or quest."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Do a 10-second slow-motion replay of yourself taking a bite of dinner."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Start a word-association chain around the table: keep it going for 12 words without pausing."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Balance an imaginary teacup on your head and say hello in your poshest voice."
+    },
+    {
+      "area": "Leisure",
+      "type": "challenge",
+      "text": "Name four things you would pack for a cosy cabin weekend."
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "Pitch a dream day trip within an hour of home: where would we go and what would we do?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "What is the coolest park, trail, beach, or town you have ever visited?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "If we could hop on a plane tomorrow morning to anywhere on Earth, where are we landing?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "What is the best picnic snack that never gets squished?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "Would you rather explore a mountain trail, a busy city market, or a quiet coastline?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "What is one local spot we drive past often that we should actually stop and explore?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "What is your favourite part of a road trip: the snacks, the music, or the destination?"
+    },
+    {
+      "area": "Out & about",
+      "type": "talk",
+      "text": "If you were a tour guide showing a visitor around our town, what are your top three stops?"
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "We are playfully lost on a hike: give your emergency snack strategy in three steps."
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "Invent a wacky tourist attraction you would definitely pull over to see."
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "If a suitcase could pack itself, what three useless things would it sneak inside?"
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "Rate the world's modes of transport (train, ferry, bike, hot-air balloon) from funniest to coolest."
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "If we went camping on Mars, what is the one silly comfort from home you refuse to leave behind?"
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "Describe a normal trip to the grocery store as if it were an epic jungle expedition."
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "What would be the funniest souvenir to bring back from the moon?"
+    },
+    {
+      "area": "Out & about",
+      "type": "funny",
+      "text": "Make up a catchy slogan for a neighbourhood park bench."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Name five countries you would love to visit in 10 seconds."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Plan a 3-item ultimate picnic basket around the table: no repeats."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Go around the table naming modes of transport without repeating until someone hesitates."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Describe a famous landmark without naming it while the table guesses where it is."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Name three things you always check before leaving the house for an outing."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Pick a colour and name three things you usually spot in that colour outside."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Give a 15-second weather-and-traffic report for tomorrow's morning commute."
+    },
+    {
+      "area": "Out & about",
+      "type": "challenge",
+      "text": "Name four things you might see on a nature trail starting with B, T, R, and S."
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "What is something you are currently working on or learning that you are proud of?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "Who at this table could coach you on a skill, and what would you ask them to teach you?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "What is one small goal you want to tick off before the end of the month?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "When you get stuck on a tricky project, what helps you unstick?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "What is a skill you want to have five years from now?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "What is something you made or finished that surprised even you?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "If you had a mentor for any hobby in the world, what hobby would you choose?"
+    },
+    {
+      "area": "Personal project",
+      "type": "talk",
+      "text": "What is one tiny habit that makes your day feel better?"
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "Do a 15-second movie-trailer voice-over for your favourite hobby: start with 'In a world...'"
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "Give your biggest current goal a dramatic wrestling-announcer introduction."
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "If procrastination were a cartoon monster, what would it look like and what would defeat it?"
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "Invent a shiny trophy for the funniest mistake you made while learning something new."
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "Describe how to tie a shoelace without using the words loop, pull, or lace."
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "If you wrote an autobiography today, what would the funny subtitle be?"
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "What skill would be hilarious to become a world champion in?"
+    },
+    {
+      "area": "Personal project",
+      "type": "funny",
+      "text": "Pitch yourself as a guest on a late-night talk show in two sentences."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Name one small step you can take tomorrow on something you care about."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Share a 10-second tip on something you are genuinely good at."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Ask someone at the table how they first learned one of their favourite skills."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Give yourself a quick high-five or fist-bump for one effort you put in today."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Name three tools or supplies you would put in your dream hobby starter kit."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Describe a project you want to try using only three adjectives."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Swap one encouraging piece of advice with the person across from you."
+    },
+    {
+      "area": "Personal project",
+      "type": "challenge",
+      "text": "Count three things you can do today that you could not do two years ago."
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "What sport or active game is the most fun to play with friends or family?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "If you could attend any major sporting event in the world, which one?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "What is the best feeling during a game: scoring, making a great pass, or a big comeback?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "Would you rather play a team sport or an individual sport like swimming, tennis, or climbing?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "What outdoor game from childhood should adults definitely play more often?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "What is your favourite way to move your body when you have loads of energy?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "Who is an athlete or teammate whose attitude you really admire?"
+    },
+    {
+      "area": "Sport",
+      "type": "talk",
+      "text": "If we invented a backyard mini-Olympics, which three events must be included?"
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "Invent a brand-new Olympic sport our family would dominate: name the sport and one silly rule."
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "Narrate the last 20 seconds of dinner like an excited sports commentator."
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "If snails competed in the Olympics, what would their highlight reel look like?"
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "Create a ridiculous victory celebration dance you can do while seated."
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "What everyday household task should officially become a timed Olympic event?"
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "If gravity were cut in half during soccer or basketball, what would happen first?"
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "Give everyone at the table a fun team jersey number and nickname."
+    },
+    {
+      "area": "Sport",
+      "type": "funny",
+      "text": "Explain the offside rule or cricket scoring in 10 seconds of pure nonsense."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Seated challenge: touch your nose with your left hand and your ear with your right, then switch fast three times."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Hold an invisible trophy overhead and give a 10-second championship acceptance speech."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Pinkie-wrestle the person next to you once: someone else counts '3, 2, 1, go!'"
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Name eight different sports in 12 seconds."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Do five seated shoulder rolls and a big stretch with the whole table."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Invent a three-clap stadium chant for tonight's chef."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "Mime a sport (surfing, archery, table tennis, bowling) while the table guesses in 5 seconds."
+    },
+    {
+      "area": "Sport",
+      "type": "challenge",
+      "text": "See who can balance a napkin on their head the longest without using hands."
+    }
+  ],
+  "version": "2.0-public"
+}
